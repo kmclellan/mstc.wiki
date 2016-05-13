@@ -1,13 +1,14 @@
 # Application Requirements
 
-Example Use Case - Booking by phone  
-Example Use Case - Booking over the internet  
-Example Use Case - Payment by phone/in person
-Example Use Case - Payment over the internet
-Example Use Case - User/Client Registration  
-Example Use Case - Oxygen Session Management  
-Example Use Case - Evacuation list of building/oxygen chamber occupants (tablet)
-Example Use Case - Registration of building occupants (tablet)
+Example Use Cases (pages to be created)
+ - Booking by phone  
+ - Booking over the internet  
+ - Payment by phone/in person
+ - Payment over the internet
+ - User/Client Registration  
+ - Oxygen Session Management  
+ - Evacuation list of building/oxygen chamber occupants (tablet)
+ - Registration of building occupants (tablet)
 
 
 Content Management  
