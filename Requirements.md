@@ -1,5 +1,7 @@
 # Application Requirements
 
+An interactive application for storing and processing data long term.
+
 Example Use Cases (pages to be created)
  - Booking by phone  
  - Booking over the internet  
@@ -12,8 +14,8 @@ Example Use Cases (pages to be created)
 
 
 Content Management  
- - Static content (this doesn't change much with time) is managed by git
- - Files, pdf's, pictures and other documents: no current opinion on file or database storage except that scanned client documents should only be accesible by approved individuals.
+ - Static content: managed by git
+ - Files, pdf's, pictures and other documents: no current opinion on file or database storage except that scanned client documents should only be accessible by approved individuals.
  - Bookings and Client details: database
 
 Styling and Design  
@@ -50,9 +52,7 @@ Security
 
 Hosting  
  - Hosting needs to be onsite and kept as simple as possible.
- - A simple, small, inexpensive headless linux box dedicated to running the application e.g. Debian or Ubuntu LTS.  
-
-Probably with two SSD hard drives (one for back-up/redundancy)
+ - A simple, small, inexpensive headless linux box dedicated to running the application e.g. Debian or Ubuntu LTS.  Probably with two SSD hard drives (one for back-up/redundancy). Maintained using Puppet?  Chef?
  - Regular back-ups
 
 Maintenance and Support  
