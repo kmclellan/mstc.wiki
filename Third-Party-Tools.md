@@ -1,0 +1,29 @@
+This page indexes all third party tools, gems, etc. that are used (or have been suggested) in MSTC. See individual articles for more detailed information on each item.
+
+* [pg](postgresql) - Database connector for use in production
+* [sass-rails](sass-rails) - For stylesheets.
+* [Uglifier](Uglifier) - a compressor for JavaScript assets
+* [coffee-rails](coffee-rails) - for .coffee assets and views
+* [jquery-rails](jquery-rails) - as the JavaScript library
+* [turbolinks](turbolinks) - makes following links in your web application faster.
+* [jbuilder](jbuilder) - Easier JSON APIs
+* [sdoc](sdoc) - generates the API under doc/api.
+* [bootstrap-sass](bootstrap-sass)
+* [autoprefixer-rails](autoprefixer-rails)
+
+Development only gems
+
+* [sqlite3](sqlite3) - Database connector for use in development
+* spring-commands-rspec
+* rspec-rails
+* capybara
+* byebug
+* web-console
+* thin
+* guard-rspec
+* guard-bundler
+* wdm if Gem.win_platform
+
+If you would like to `add` a page on a third party tool you think could be helpful or have already added to the project, use [this template](https://github.com/YaleSTC/reservations/wiki/Template_function----BASE-ARTICLES-OFF-THIS!!) to format the new page.
+
+For more information on development techniques, tricks, etc. (that are not necessarily third party), see [this](https://github.com/YaleSTC/reservations/wiki/misc-dev-doc) page.
