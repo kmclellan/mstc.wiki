@@ -1,9 +1,7 @@
-So, you want to contribute to the MSTC app?
+So, you want to contribute to the MSTC app?  Most of the following can also be found in the [README](https://github.com/kmclellan/mstc).
 
-Installing MSTC locally
+Installing MSTC locally for Development
 -------------------------------
-
-## Installation for Development
 
 ### Requirements
 
