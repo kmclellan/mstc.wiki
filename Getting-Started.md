@@ -1,0 +1,53 @@
+So, you want to contribute to the MSTC app?
+
+Installing MSTC locally
+-------------------------------
+
+## Installation for Development
+
+### Requirements
+
+Before you get started, the following needs to be installed:
+
+  * **Ruby**. Version 2.2.4 (Windows) or 2.3.1 (Linux)
+  * [**RubyGems**](http://rubygems.org/)
+  * **Bundler**: `gem install bundler`
+  * [**Git**](http://help.github.com/git-installation-redirect)
+
+Grab the code:
+
+```
+git clone git://github.com/kmclellan/mstc.git
+```
+
+Install the dependancies:
+
+```
+cd mstc
+bundle install
+```
+
+Initiate your development database:
+
+```
+bundle exec rake db:create
+bundle exec rake db:migrate
+```
+
+(Currently do not have a schema to load.)
+
+To view the application run a Rack webserver.  In production this will be Phusion Passenger (simple and reliable deployment).  For development I am currently using Thin.
+
+```
+bundle exec thin start
+```
+
+http://localhost:3000
+
+### Stories/Issues/Tickets
+
+The MSTC team works primarily using Github issues. Head on over to the [issues](https://github.com/kmclellan/mstc/issues) page and look for something you want to work on. (Or, if you have a feature idea/unknown bug, open a new issue!). Before you go ahead and make a new branch, be sure to check out the [project naming conventions](Conventions). 
+
+Now that you've got a fresh branch named after your issue, get coding!
+
+You can find more useful developer resources in the sidebar ->
