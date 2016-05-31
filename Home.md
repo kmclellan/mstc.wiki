@@ -8,6 +8,22 @@ There are over 50 independent charity therapy centres for people with MS across 
 
 Initially created for the [MS Therapy Centre Lothian](http://www.mstc-lothian.org.uk/) which is part of a network of  Multiple Sclerosis National Therapy Centres [Multiple Sclerosis National Therapy Centres](http://www.msntc.org.uk/index.php).
 
+## Introduction to this Wiki
+
+This is the developer wiki, aimed primarily at people who are interested in contributing to the MSTC project (or for current developers trying to fix their broken installation).
+
+If you are a user wanting to learn more about the project, head over to our [user documentation website](https://kmclellan.github.io/mstc/).
+
+The sidebar divides the wiki into different sections for developers.
+
+ * Getting Started provides local installation instructions for your own MSTC app.
+ * Editing Conventions provides detailed information on development process and naming conventions
+ * Third Party Tools documents gems and other tools used in the MSTC app
+ * Developer Tips/Tricks details tools, scripts, or techniques that may be useful in development
+ * Miscellaneous Developer Info provides links to additional resources that may be useful for development.
+
+Alternatively, click on the Pages tab to view a list of every page in the wiki.
+
 ## Contributing
 
 Please see readme.md
