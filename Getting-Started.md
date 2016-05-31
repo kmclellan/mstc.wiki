@@ -32,7 +32,9 @@ bundle exec rake db:create
 bundle exec rake db:migrate
 ```
 
-(Currently do not have a schema to load.)
+(Currently there is not a schema to load.)
+
+#### Finally
 
 To view the application run a Rack webserver.  In production this will be Phusion Passenger (simple and reliable deployment).  For development I am currently using Thin.
 
@@ -40,7 +42,7 @@ To view the application run a Rack webserver.  In production this will be Phusio
 bundle exec thin start
 ```
 
-http://localhost:3000
+Just point your browser to [```localhost:3000```](http://localhost:3000) to view your local development instance.
 
 ### Stories/Issues/Tickets
 
