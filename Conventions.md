@@ -1,4 +1,4 @@
-Please also see CONTRIBUTING.md
+Please also see [CONTRIBUTING.md](https://github.com/kmclellan/mstc/blob/master/CONTRIBUTING.md)
 
 # Suggested Development Workflow
 [See Development-Workflow](Development-Workflow) 
