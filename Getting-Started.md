@@ -10,7 +10,7 @@ Before you get started, the following needs to be installed:
   * **Ruby**. Version 2.2.4 (Windows) or 2.3.1 (Linux)
   * [**RubyGems**](http://rubygems.org/)
   * **Bundler**: `gem install bundler`
-  * [**Git**](http://help.github.com/git-installation-redirect)
+  * [**Git**](https://help.github.com/articles/set-up-git/)
 
 Grab the code:
 
