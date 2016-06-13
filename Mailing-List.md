@@ -1,0 +1,1 @@
+The MSTC app has a Google Group at [https://groups.google.com/forum/#!forum/mstc-app].
