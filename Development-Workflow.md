@@ -19,4 +19,4 @@
 3. [TODO] check code quality (e.g. [Rubocop](http://batsov.com/rubocop/))
 4. Update Changelog (see [[Changelog Guidelines]])
 5. Issue pull request
-  * while possible, convert issue to pull request using [Hub](https://github.com/kmclellan/wiki/Hub-Issue-to-Pull-Request-Conversion)
+  * while possible, convert issue to pull request using [Hub](https://github.com/kmclellan/mstc/wiki/Hub-Issue-to-Pull-Request-Conversion)
