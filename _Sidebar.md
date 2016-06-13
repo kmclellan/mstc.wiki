@@ -1,9 +1,7 @@
-[Getting Started]
+[Getting Started](Getting-Started)
 
-[Conventions]
+[Conventions](Conventions)
 
-[Third Party Tools]
+[Third Party Tools](Third-Party-Tools)
 
-[Developer Resources]
-
-[User Stories]
+[Developer Resources](Developer-Resources)
