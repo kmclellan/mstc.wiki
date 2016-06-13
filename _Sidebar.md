@@ -1,6 +1,6 @@
 [Getting Started](Getting-Started)
 
-[Editing Conventions](Conventions)
+[Conventions](Conventions)
 
 [Third Party Tools](Third-Party-Tools)
 
