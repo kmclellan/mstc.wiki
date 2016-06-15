@@ -33,3 +33,5 @@ An admin user must be logged in.
 6. Confirms booking
 
 ### Postconditions
+
+A service is booked for a client.
