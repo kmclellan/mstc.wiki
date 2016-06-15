@@ -22,6 +22,8 @@ The application will also provide reports from the data that it captures.
 * [[Usage Reports]]
 * [[Signing Into Building]]
 * [[Emergencies]]
+* [[Little Extras]]
+* [[]]
 
 ----------
 Template:
