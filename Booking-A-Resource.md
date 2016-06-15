@@ -22,8 +22,14 @@ An admin user must be logged in.
 2. Admin user goes to booking area.
 3. Selects resource to book.
 4. Selects time slot.
-5. Reserves for client.
+5. Selects client 
+6. Confirms booking.
 
 ### Alternative Paths
+
+2. Admin user goes to client's page.
+3. Selects resource to book from list of client's most popular bookings
+4. Selects time slot (if necessary)
+6. Confirms booking
 
 ### Postconditions
