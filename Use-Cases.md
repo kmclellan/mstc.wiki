@@ -12,7 +12,7 @@ The application will also provide reports from the data that it captures.
 
 * [[Creating A Bookable Resource]]
 * [[Booking A Resource]]
-* [[Managing Oxygen Therapy Session]]
+* [[Managing An Oxygen Therapy Session]]
 * [[Add User]]
 * [[Add Client]]
 * [[Managing Client Records]]
