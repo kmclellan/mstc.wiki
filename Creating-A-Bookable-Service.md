@@ -23,7 +23,7 @@ User must be logged in and an Admin
 1. User goes to service administration area.
 2. Adds a service. e.g. Physio Circuit
 3. Adds resources required by service. (if any)
-4. Adds resources which can be used by service. (if any - at least one resource from in 3 or 4 is required)
+4. Adds resources which can be used by service. (if any - at least one resource must be selected in either step 3 or 4)
 5. Creates timetable.  Double booking of resources is not allowed.
 6. Set review date for timetable.
 6. Set end date for timetable. (optional)
