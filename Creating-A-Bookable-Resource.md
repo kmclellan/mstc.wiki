@@ -6,7 +6,9 @@ A new bookable resource is added to the system.
 
 ### Rationale
 
-Every MS Therapy Centre has a unique blend of services which clients can book.  Centres should be able to add only the services which they provide to the application and not be burdened with an all encompassing array that doesn't really suit them.
+Every MS Therapy Centre has a unique blend of resources and services which clients can book.  Centres should be able to add only the resources and services which they provide to the application and not be burdened with an all encompassing array that doesn't really suit them.
+
+Resources are a limited number of rooms and objects required by bookable services.
 
 ### Users
 
@@ -19,8 +21,7 @@ User must be logged in and an Admin
 ### Basic Course of Events
 
 1. User goes to resource administration area.
-2. Adds a resource.
-3. Creates timetable for resource.
+2. Adds a resource. e.g. Room 1
 
 ### Alternative Paths
 
