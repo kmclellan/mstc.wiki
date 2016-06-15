@@ -33,3 +33,5 @@ An admin user must be logged in.
 6. Confirms booking
 
 ### Postconditions
+
+A resource is booked for a client.
