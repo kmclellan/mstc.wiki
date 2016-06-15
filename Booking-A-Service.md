@@ -28,7 +28,7 @@ An admin user must be logged in.
 ### Alternative Paths
 
 2. Admin user goes to client's page.
-3. Selects serviceto book from list of client's most popular bookings
+3. Selects service to book from list of client's most popular bookings
 4. Selects time slot (if necessary)
 6. Confirms booking
 
