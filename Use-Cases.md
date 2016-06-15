@@ -1,7 +1,4 @@
-Use Cases
-============
-How we plan to use the MSTC app
----------------------------------------------------------
+## How we plan to use the MSTC app
 
 The MSTC application will be used to manage:
 * the services provided by the MS Therapy Centre Lothian;
@@ -11,3 +8,15 @@ The MSTC application will be used to manage:
 
 The application will also provide reports from the data that it captures.
 
+## Use Cases
+
+* [[Creating A Resource]]
+* [[Booking A Resource]]
+* [[Managing Oxygen Therapy Session]]
+* [[Add User]]
+* [[Add Client]]
+* [[Managing Client Records]]
+* [[Client Payments and Receipts]]
+* [[Usage Reports]]
+* [[Signing Into Building]]
+* [[Emergencies]]
