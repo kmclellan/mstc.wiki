@@ -10,7 +10,7 @@ The application will also provide reports from the data that it captures.
 
 ## Use Cases
 
-* [[Creating A Resource]]
+* [[Creating A Bookable Resource]]
 * [[Booking A Resource]]
 * [[Managing Oxygen Therapy Session]]
 * [[Add User]]
