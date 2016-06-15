@@ -6,4 +6,4 @@
 
 [[Developer Resources]]
 
-[[User Stories]]
+[[Use Cases]]
