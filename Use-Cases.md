@@ -11,7 +11,9 @@ The application will also provide reports from the data that it captures.
 ## Use Cases
 
 * [[Creating A Bookable Resource]]
+* [[Creating A Bookable Service]]
 * [[Booking A Resource]]
+* [[Booking A Service]]
 * [[Managing An Oxygen Therapy Session]]
 * [[Adding A User]]
 * [[Adding A Client]]
