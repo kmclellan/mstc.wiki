@@ -22,3 +22,24 @@ The application will also provide reports from the data that it captures.
 * [[Usage Reports]]
 * [[Signing Into Building]]
 * [[Emergencies]]
+
+----------
+Template:
+
+----------
+
+## Use Case: Template
+
+### Summary
+
+### Rationale
+
+### Users
+
+### Preconditions
+
+### Basic Course of Events
+
+### Alternative Paths
+
+### Postconditions
