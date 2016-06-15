@@ -18,8 +18,9 @@ User must be logged in and an Admin
 
 ### Basic Course of Events
 
-1. User goes to resource administration area
-2. Adds a resource
+1. User goes to resource administration area.
+2. Adds a resource.
+3. Creates timetable for resource.
 
 ### Alternative Paths
 
