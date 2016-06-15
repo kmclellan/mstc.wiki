@@ -8,6 +8,8 @@ The MSTC application will be used to manage:
 
 The application will also provide reports from the data that it captures.
 
+Related: [[Little Extras]], [[User Types]]
+
 ## Use Cases
 
 * [[Creating A Bookable Resource]]
@@ -22,7 +24,6 @@ The application will also provide reports from the data that it captures.
 * [[Usage Reports]]
 * [[Signing Into Building]]
 * [[Emergencies]]
-* [[Little Extras]]
 * [[]]
 
 ----------
