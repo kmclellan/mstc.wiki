@@ -28,3 +28,7 @@ A Payment User or Admin needs to be logged in.
 ### Postconditions
 
 New donor is added to the system.
+
+### Notes
+
+If a donor has the same post code or phone number of another donor or client then the user should be notified and asked if they are sure that they want to go ahead with adding the donor to the system.
