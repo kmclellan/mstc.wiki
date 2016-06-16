@@ -8,7 +8,7 @@ The MSTC application will be used to manage:
 
 The application will also provide reports from the data that it captures.
 
-Related: [[Little Extras]], [[User Types and Information]]
+Related: [[Little Extras]], [[User Types and Required User Information]]
 
 ## Use Cases
 
