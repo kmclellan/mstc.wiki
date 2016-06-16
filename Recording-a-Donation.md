@@ -32,4 +32,7 @@ Payment User must be logged in
 
 ### Alternative Paths
 
+1. A donation can be initiated from a donor's details (donor details would already be completed).
+1. A donation can be initiated from a client's details but would be treated as a payment without any line items other than a donation line.
+
 ### Postconditions
