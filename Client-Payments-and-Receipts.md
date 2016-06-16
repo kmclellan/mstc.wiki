@@ -24,11 +24,14 @@ A payment user is logged into the system
 4. Selects Awaiting Payment
 5. Presented with a list of services awaiting payment, their individual costs and the grand total due.
 6. Deselects the lines/groups that are not going to be paid for (or deselects all, and selects appropriate lines/groups)
-7. Is provided a new total for the client after each changed.
-8. Commits selection for payment.
-9. Takes payment from client.
-10. Issues receipt which is emailed to client as a pdf.
-11. Views and prints pdf receipt for client if required.
+7. Is provided a new total for the client after each change.
+8. Adds a donation line if client desires.
+ 1. If client is not registered for gift aid then user is prompted to ask client about gift aid.
+ 1. When an amount is entered into the donation line then the overall total is automatically updated.
+9. Commits selection for payment.
+10. Takes payment from client.
+11. Issues receipt which is emailed to client as a pdf.
+12. Views and prints pdf receipt for client if required.
 
 
 ### Alternative Paths
