@@ -19,7 +19,7 @@ New clients who are not registered users yet.
 1. A new client is given a tablet in the centre with a browser window on the add new client page OR a URL to use from home.
 2. The new client first completes the information required for a new user and is registered on the system.
 3. They are then logged in as themselves.
-4. They complete the new client wizard.
+4. They complete the new client wizard (for the information that this should capture, please see [[User Types and Required User Information]])
 5. They now have an account on the system with their client details recorded.
 
 
