@@ -42,8 +42,8 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
  * Gender
  * Birth Date
  * Wheelchair User
- * Evaluation Status (Oxygen Therapy)
- * Protocol applicable to client (Oxygen Therapy)
+ * Evaluation Status (Oxygen Therapy) (Not user modifiable)
+ * Protocol applicable to client (Oxygen Therapy) (Not user modifiable)
 
 ### Volunteer
 
