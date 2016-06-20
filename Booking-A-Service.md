@@ -35,3 +35,9 @@ An admin user must be logged in.
 ### Postconditions
 
 A service is booked for a client.
+
+### Notes
+
+It could be good to be able to add names to a waiting list for a service, if a cancellation is received then the first client in the queue is notified by email and asked to confirm if they can attend or not.  Perhaps an admin user could also be notified by email so that they can call the client?  What would adequate notification be?  Perhaps person in the queue could define this for themselves?
+
+In case of full services: it would be good to know if a user would have booked a service if it had been available. (provide cost of cancellations, allows analysis of clients who cost the centre through overbooking/last minute cancellations).
