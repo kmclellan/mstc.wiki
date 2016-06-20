@@ -8,7 +8,7 @@ The MSTC application will be used to manage:
 
 The application will also provide reports from the data that it captures.
 
-Related: [[Little Extras]], [[User Types and Required User Information]]
+Related: [[Little Extras]], [[User Types and Required User Information]], [[Deleting Resources, Services, Users etc]]
 
 ## Use Cases
 
@@ -20,7 +20,6 @@ Related: [[Little Extras]], [[User Types and Required User Information]]
 * [[Adding A User]]
 * [[Adding A Client]]
 * [[Adding A Donor]]
-* [[Deleting Resources, Services, Users etc]]
 * [[Managing Client Records]]
 * [[Client Payments and Receipts]]
 * [[Recording a Donation]]
