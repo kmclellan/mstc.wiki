@@ -2,6 +2,7 @@
 
 * [Admin](#admin)
 * [Client](#client)
+* [Therapist](#therapist)
 * [Volunteer](#volunteer)
 * [Oxygen Session](#oxygen-session)
 
@@ -21,6 +22,10 @@
 * Next Review date
 
 ### Admin
+
+None
+
+### Therapist
 
 None
 
