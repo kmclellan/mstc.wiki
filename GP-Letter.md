@@ -29,6 +29,6 @@ Example [GP Notification Letter](https://github.com/kmclellan/mstc/blob/master/d
 
 I am not sure how to deal with this at the moment.  
 
-The form letter could be more or less hard coded into the application or it's contents could be determined by each therapy centre (based on a default template) with most aspects of the letter maintained in the database.  
+The form letter could be more or less hard coded into the application or it's contents could be determined by each therapy centre (based on a default/example template) with most aspects of the letter maintained in the database.  
 
 In particular, we would need to decide how to handle each centre's individual headers, footers and logos.  As this is an open source project these cannot be hard coded for security reasons.
