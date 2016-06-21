@@ -19,6 +19,7 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 * [[Managing An Oxygen Therapy Session]]
 * [[Adding A User]]
 * [[Adding A Client]]
+* [[GP Letter]]
 * [[Adding A Donor]]
 * [[Managing Client Records]]
 * [[Client Payments and Receipts]]
