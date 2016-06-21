@@ -21,6 +21,10 @@ When a new client completes the registration process the letter is included in t
 
 ### Alternative Paths
 
+An admin can generate a new GP notification letter when viewing a client's details.
+
+When a client's doctor's details are updated then the GP letter is included in the notification email to admins.
+
 ### Postconditions
 
 Example [GP Notification Letter for Oxygen Therapy](https://github.com/kmclellan/mstc/blob/master/doc/GP%20Notification%20Letter%20(Oxygen%20Therapy).doc)
