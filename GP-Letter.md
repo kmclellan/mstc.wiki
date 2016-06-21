@@ -4,7 +4,7 @@
 
 Generates a personalised letter for a client's GP (MS Word 2010 format).
 
-(Important - see [[#Notes]] below.)
+(Important - see [Notes](#notes) below.)
 
 ### Rationale
 
