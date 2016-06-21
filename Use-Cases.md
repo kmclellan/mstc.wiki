@@ -19,8 +19,8 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 * [[Managing An Oxygen Therapy Session]]
 * [[Adding A User]]
 * [[Adding A Client]]
-* [[GP Letter for Oxygen Therapy]]
-* [[GP Letter for Physiotherapy]]
+* [[GP Letter for Oxygen Therapy]] (to be completed)
+* [[GP Letter for Physiotherapy]] (to be completed)
 * [[Adding A Donor]]
 * [[Managing Client Records]]
 * [[Client Payments and Receipts]]
