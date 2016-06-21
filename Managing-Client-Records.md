@@ -20,7 +20,7 @@ Admin user logged in
 
 ### Basic Course of Events
 
-1. Admin user goes to client page which contains the client's basic information (see [User Types and Required User Information]).  
+1. Admin user goes to client page which contains the client's basic information (see [[User Types and Required User Information]]).  
 2. Medical records can be revealed by clicking "Show Medical Records".
 3. To edit any of the shown fields the admin user needs to click an edit button.
 4. If they want to edit a field that has not been revealed then they still have the option to reveal those fields.
