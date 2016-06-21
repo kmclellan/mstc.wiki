@@ -8,6 +8,7 @@ Generates a personalised letter for a client's GP (MS Word 2010 format).
 
 ### Rationale
 
+Therapists should be encouraged to document as much of a client's therapy through the application as possible to reduce multiple reference points for client records.  By asking therapists to add (and maintain) a clients physiotherapy problems, management plan, goals, and progress to the application this information can be used to automatically generate a GP notification letter for them and reduce their administration time.
 
 ### Users
 
