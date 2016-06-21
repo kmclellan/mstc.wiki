@@ -33,6 +33,7 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
 * Next of kin & Contact Details
 * Referal Type
 * Registration Date
+* Client Record reviewed by admin (date and person)
 * Medical Record
  * Diagnosis/Illnesses
  * Diagnosis Date (for each illness?)
@@ -44,6 +45,7 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
  * Wheelchair User
  * Evaluation Status (Oxygen Therapy) (Not user modifiable)
  * Protocol applicable to client (Oxygen Therapy) (Not user modifiable)
+ * Notes for Oxygen Session Users
 
 ### Volunteer
 
