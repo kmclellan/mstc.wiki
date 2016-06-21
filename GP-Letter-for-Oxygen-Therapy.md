@@ -23,7 +23,7 @@ When a new client completes the registration process the letter is included in t
 
 ### Postconditions
 
-Example [GP Notification Letter](https://github.com/kmclellan/mstc/blob/master/doc/GP%20Notification%20Letter%20(Oxygen%20Therapy).doc)
+Example [GP Notification Letter for Oxygen Therapy](https://github.com/kmclellan/mstc/blob/master/doc/GP%20Notification%20Letter%20(Oxygen%20Therapy).doc)
 
 ### Notes
 
