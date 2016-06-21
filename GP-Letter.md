@@ -4,6 +4,8 @@
 
 Generates a personalised letter for a client's GP (MS Word 2010 format).
 
+(Important - see [[#Notes]] below.)
+
 ### Rationale
 
 When a client registers with the centre a letter needs to be sent to their GP to inform them that they will be using the centre's services.  The system can be used to generate this letter automatically instead of it being produced manually for each client.
