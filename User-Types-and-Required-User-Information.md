@@ -17,6 +17,8 @@
 * Address
 * main phone number
 * second phone number
+* new user information reviewed by admin (date and person)
+* Next Review date
 
 ### Admin
 
@@ -34,6 +36,7 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
 * Referal Type
 * Registration Date
 * Client Record reviewed by admin (date and person)
+* Next Review date (necessary? Use User review date?)
 * Medical Record
  * Diagnosis/Illnesses
  * Diagnosis Date (for each illness?)
@@ -45,6 +48,8 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
  * Wheelchair User
  * Evaluation Status (Oxygen Therapy) (Not user modifiable)
  * Protocol applicable to client (Oxygen Therapy) (Not user modifiable)
+ * Client Medical Record reviewed by admin (date and person)
+ * Next Review date (necessary? Use User review date?)
  * Notes for Oxygen Session Users
 
 ### Volunteer
