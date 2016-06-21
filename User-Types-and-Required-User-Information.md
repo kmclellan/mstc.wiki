@@ -27,7 +27,7 @@ None
 
 ### Therapist
 
-None
+* Type (multiple types are allowed): Physiotherapy, Pilates, Yoga, Acupuncture, Massage, Aroma Therapy, Reiki, Ear Candles
 
 ### Client
 
