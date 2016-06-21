@@ -25,6 +25,8 @@ New clients who are not registered users yet.
 
 ### Alternative Paths
 
-If a new client is interupted then they can log into the system and resume the wizard from where they left off.
+If a new client is interrupted then they can log into the system and resume the wizard from where they left off.
 
 ### Postconditions
+
+Admin users are notified by email that a new client has completed the registration wizard and their details need to be reviewed.  A [[GP Letter]] is included in the email as an attachment.
