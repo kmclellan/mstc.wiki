@@ -19,29 +19,29 @@ Admin
 1. An Admin user creates a form letter using their centre's default letterhead.  
 2. They save the letter in xml format and then add the following text to replace/represent the desired information that they want inserted into the letter by the application.
 
-[Day]
-[Date]
-[Client GP surname]
-[Client GP Address]
-[Client Title]
-[Client Family Name]
-[Client Name] = Name in Full
-[Client Address]
-[Client Date of Birth]
-[His/Her] = Correct possessive adjective for the client
-[MS Therapy Centre] = Centre's name
-[patient’s illness]
-[Physiotherapy Problems]
-[Current Physiotherapy Management]
-[Current Physiotherapy Goals]
-[Therapy Centre’s Phone Number]
-[Therapy Centre’s website]
-[Assigned Physiotherapist]
-[Name of Therapy Centre’s Representative] = Person who is generating letter
-[Position]
-[name of honorary medical advisor]
-[email of honorary medical advisor]
-[telephone number of honorary medical advisor]
+* [Day]
+* [Date]
+* [Client GP surname]
+* [Client GP Address]
+* [Client Title]
+* [Client Family Name]
+* [Client Name] = Name in Full
+* [Client Address]
+* [Client Date of Birth]
+* [His/Her] = Correct possessive adjective for the client
+* [MS Therapy Centre] = Centre's name
+* [patient’s illness]
+* [Physiotherapy Problems]
+* [Current Physiotherapy Management]
+* [Current Physiotherapy Goals]
+* [Therapy Centre’s Phone Number]
+* [Therapy Centre’s website]
+* [Assigned Physiotherapist]
+* [Name of Therapy Centre’s Representative] = Person who is generating letter
+* [Position]
+* [name of honorary medical advisor]
+* [email of honorary medical advisor]
+* [telephone number of honorary medical advisor]
 
 
 ### Alternative Paths
