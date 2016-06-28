@@ -57,6 +57,7 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
  * Client Medical Record reviewed by admin (date and person)
  * Next Review date (necessary? Use User review date?)
  * Notes for Oxygen Session Users
+ * Notes for Each Type of Therapist
 
 ### Volunteer
 
