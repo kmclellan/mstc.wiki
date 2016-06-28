@@ -42,6 +42,7 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
 * Registration Date
 * Client Record reviewed by admin (date and person)
 * Next Review date (necessary? Use User review date?)
+* Services Used
 * Medical Record
  * Diagnosis/Illnesses
  * Diagnosis Date (for each illness?)
