@@ -58,6 +58,11 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
  * Next Review date (necessary? Use User review date?)
  * Notes for Oxygen Session Users
  * Notes for each type of therapist or for each service used
+* Physiotherapy Record
+ * Physiotherapy Problems
+ * Current Physiotherapy Management
+ * Current Physiotherapy Goals
+ * Assigned Physiotherapist
 
 ### Volunteer
 
