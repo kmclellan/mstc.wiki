@@ -26,7 +26,7 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 * [[Adding A Form Letter]]
 * [[GP Letter for Oxygen Therapy]] (to be completed)
 * [[GP Letter for Physiotherapy]] (to be completed)
-* [[Adding A Donor]]
+* [[Adding A Donor]] (Not a type of application user - like a CRM for donors)
 * [[Managing Client Records]]
 * [[Manage Client Physiotherapy Record]]
 * [[Client Payments and Receipts]]
