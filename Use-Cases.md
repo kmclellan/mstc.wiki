@@ -20,15 +20,14 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 * [[Managing An Oxygen Therapy Session]]
 * [[Adding A User]], [[Removing A User]]
 * [[Adding A Client]], [[Removing A Client]]
-* [[Adding An Oxygen Session User]]
+* [[Adding An Oxygen Session User]], [[Removing An Oxygen Session User]]
 * [[Oxygen Session User Exam]] (just an idea)
-* [[Removing An Oxygen Session User]]
 * [[Adding A Form Letter]]
 * [[GP Letter for Oxygen Therapy]] (to be completed)
 * [[GP Letter for Physiotherapy]] (to be completed)
 * [[Adding A Donor]]
 * [[Managing Client Records]]
-* [[Client Physiotherapy Record]]
+* [[Manage Client Physiotherapy Record]]
 * [[Client Payments and Receipts]]
 * [[Recording a Donation]]
 * [[Usage Reports]]
