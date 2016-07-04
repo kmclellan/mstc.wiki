@@ -15,12 +15,14 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 * [[Creating A Bookable Resource]]
 * [[Creating A Bookable Service]]
 * [[Booking A Resource]]
-* [[Booking A Service]]
+* [[Booking A Service]], [[Cancelling A Client Booking]]
+* [[Client Self Booking]], [[Client Self Cancelling]] (via internet or on site with a tablet)
 * [[Managing An Oxygen Therapy Session]]
-* [[Adding A User]]
-* [[Removing A User]]
-* [[Adding A Client]]
-* [[Removing A Client]]
+* [[Adding A User]], [[Removing A User]]
+* [[Adding A Client]], [[Removing A Client]]
+* [[Adding An Oxygen Session User]]
+* [[Oxygen Session User Exam]] (just an idea)
+* [[Removing An Oxygen Session User]]
 * [[Adding A Form Letter]]
 * [[GP Letter for Oxygen Therapy]] (to be completed)
 * [[GP Letter for Physiotherapy]] (to be completed)
