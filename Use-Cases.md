@@ -18,7 +18,9 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 * [[Booking A Service]]
 * [[Managing An Oxygen Therapy Session]]
 * [[Adding A User]]
+* [[Removing A User]]
 * [[Adding A Client]]
+* [[Removing A Client]]
 * [[Adding A Form Letter]]
 * [[GP Letter for Oxygen Therapy]] (to be completed)
 * [[GP Letter for Physiotherapy]] (to be completed)
