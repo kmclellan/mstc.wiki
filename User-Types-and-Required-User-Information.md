@@ -59,10 +59,12 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
  * Notes for Oxygen Session Users
  * Notes for each type of therapist or for each service used
 * Physiotherapy Record
- * Physiotherapy Problems
- * Current Physiotherapy Management
- * Current Physiotherapy Goals
- * Assigned Physiotherapist
+ * Physiotherapy Problems (Client Viewable)
+ * Current Physiotherapy Management (Client Viewable)
+ * Current Physiotherapy Goals (Client Viewable)
+ * Assigned Physiotherapist (Client Viewable)
+ * Therapist's Notes (Client Viewable?)
+ * Physiotherapy History
 
 ### Volunteer
 
