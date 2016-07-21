@@ -1,6 +1,6 @@
 ## Introduction
 
-[[Introduction To Use Cases for Users]] - if you are new to use cases and would like to know how they work so that you can review them or help with them in other ways then please start here!  If you would like to help with writing the use cases you can create a [github.com](https://github.com/join) account for yourself and let kmclellan know so that you can be added as a collaborator and contribute directly to the project.
+[[Introduction To Use Cases for Users]] - if you are new to use cases and would like to know how they work so that you can review them or help with them in other ways then [please start here](Introduction To Use Cases for Users)!  If you would like to help with writing the use cases you can create a [github.com](https://github.com/join) account for yourself and let kmclellan know so that you can be added as a collaborator and contribute directly to the project.
 
 ## How we plan to use the MSTC app
 
