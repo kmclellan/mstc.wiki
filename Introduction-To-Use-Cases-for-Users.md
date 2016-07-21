@@ -7,7 +7,7 @@ Use cases are used in software programming to help define the goals of the softw
 * design goals (a nice, simple to use interface), 
 * programmatic goals (automatic generation of reports) etc...  
 
-A use case is primarily a list of actions/interactions between a user and a system to achieve one or more of these goals although it also provide a fuller context to these actions to ensure everyone understands what is required.
+A use case is primarily a list of actions/interactions between a user and a system to achieve one or more of these goals although it also provides a fuller context to these actions to ensure everyone understands what is required.
 
 In the case of the MSTC application, programmers will use the list of actions, and their context, in each use case to help them design the software.  So, as a user involved in helping to create a use case, you will not need to concern yourself with how the software achieves your goals.  You simply need to focus on the process that you want the system to capture (normally this would be a business process).  If you can think of an ideal method for a programmer to use then that would be great but your main goal is to keep it simple.  
 
