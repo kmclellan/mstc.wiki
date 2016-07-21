@@ -1,3 +1,7 @@
+## Introduction
+
+[[Introduction To Use Cases for Users]] - if you are new to use cases and would like to know how they work then please start here!
+
 ## How we plan to use the MSTC app
 
 The MSTC application will be used to manage:
