@@ -26,7 +26,7 @@ Alternatively, click on the Pages tab to view a list of every page in the wiki.
 
 ## Contributing
 
-Please see readme.md
+Please see [readme.md](https://github.com/kmclellan/mstc) and [CONTRIBUTING.md](https://github.com/kmclellan/mstc/blob/master/CONTRIBUTING.md)
 
 ## License / Copyright
 
