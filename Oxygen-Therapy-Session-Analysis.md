@@ -19,6 +19,7 @@ Possible questions:
 1. Are flush requests seasonal?
 1. What are recorded user issues?
 1. Time for the chamber to pressurise and depressurise for each preasure: mean, mode, median and standard deviation.
+1. Ear problems: users; times of the year.
 
 ### Users
 
