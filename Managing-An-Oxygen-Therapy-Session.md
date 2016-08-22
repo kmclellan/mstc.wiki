@@ -18,7 +18,7 @@ Oxygen Session user must be logged in
 
 ### Basic Course of Events
 
-From: https://github.com/kmclellan/mstc/blob/master/doc/Oxygen%20Session.txt
+See: https://github.com/kmclellan/mstc/blob/master/doc/Oxygen%20Session.txt
 
 Initiate Session, confirm clients present/absent, safety checklist, begin pressurisation, on going pressure and safety checks.
 
