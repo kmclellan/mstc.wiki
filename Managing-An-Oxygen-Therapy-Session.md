@@ -22,7 +22,7 @@ See: https://github.com/kmclellan/mstc/blob/master/doc/Oxygen%20Session.txt
 
 1. Initiate Session, confirm clients present or absent, add clients if required, (on a tablet/convertible so can be read out in the chamber) safety checklist, begin pressurisation, on going pressure and safety checks.
 
-1. If bell is rung then note reasons, add notes to a client if necessary.
+1. If bell is rung then note reasons, add notes to a client if necessary. e.g. ear problems, mask problems
 
 1. At Pressure, masks on, begin timer.  If timer needs to be paused during session than note reasons.  Application beeps every 15 minutes for Oxygen level checks.  Take note of when flushes are started and finished, plus the reason for the flush.
 
