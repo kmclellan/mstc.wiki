@@ -52,7 +52,7 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
  * Gender
  * Birth Date
  * Wheelchair User
- * Wheelchair Width - admin defined, probably between 1 and 3 (fractions allowed). Must be defined by admin if client is a wheelchair user.
+ * Wheelchair Width - admin defined, probably between 1 and 3 (fractions allowed). Must be assessed and defined by admin if client is a wheelchair user before client can book an oxygen therapy session.
  * Evaluation Status (Oxygen Therapy) (Not user modifiable)
  * Protocol applicable to client (Oxygen Therapy) (Not user modifiable)
  * Client Medical Record reviewed by admin (date and person)
