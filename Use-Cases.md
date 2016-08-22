@@ -23,7 +23,7 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 * [[Booking A Resource]]
 * [[Booking A Service]], [[Cancelling A Client Booking]]
 * [[Client Self Booking]], [[Client Self Cancelling]] (via internet or on site with a tablet)
-* [[Client Polls]]
+* [[Client Polls and Surveys]]
 * [[Managing An Oxygen Therapy Session]]
 * [[Oxygen Therapy Session Analysis]]
 * [[Adding A User]], [[Removing A User]]
