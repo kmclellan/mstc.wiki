@@ -25,6 +25,7 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 * [[Client Self Booking]], [[Client Self Cancelling]] (via internet or on site with a tablet)
 * [[Client Polls and Surveys]]
 * [[Managing An Oxygen Therapy Session]]
+* [[Managing A Physio Therapy Session]]
 * [[Oxygen Therapy Session Logs]]
 * [[Oxygen Therapy Session Analysis]]
 * [[Adding A User]], [[Removing A User]]
