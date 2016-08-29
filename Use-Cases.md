@@ -25,7 +25,7 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 * [[Client Self Booking]], [[Client Self Cancelling]] (via internet or on site with a tablet)
 * [[Client Polls and Surveys]]
 * [[Managing An Oxygen Therapy Session]]
-* [[Managing A Physiotherapy Session]]
+* [[Managing A Physiotherapy Session]] (to be completed)
 * [[Oxygen Therapy Session Logs]]
 * [[Oxygen Therapy Session Analysis]]
 * [[Adding A User]], [[Removing A User]]
@@ -41,7 +41,7 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 * [[Client Payments and Receipts]]
 * [[Recording a Donation]]
 * [[Usage Reports]]
-* [[Signing Into Building]]
+* [[Signing Into Building]] (Visitor Management)
 * [[Emergencies]]
 * [[]]
 
