@@ -1,6 +1,6 @@
-# MSTC CRM with OTSM
+# MSTC CRM with TSM
 
-Multiple Sclerosis Therapy Centre Client and Resource Management with Oxygen Therapy Session Management
+Multiple Sclerosis Therapy Centre Client and Resource Management with Therapy Session Management
 
 ## About
 
