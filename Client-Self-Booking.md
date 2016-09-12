@@ -2,7 +2,7 @@
 
 ### Summary
 
-Client user logs into application over the internet, or locally, to manage their own bookings.
+Client user logs into application over the internet, or locally (with their own device or one the centre provides), to manage their own bookings.
 
 ### Rationale
 
