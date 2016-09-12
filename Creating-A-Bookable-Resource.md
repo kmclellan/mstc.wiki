@@ -30,3 +30,7 @@ None
 ### Postconditions
 
 The list of bookable resources is updated.  The new resource can now be booked just like any other.
+
+### User Stories
+
+As an admin user I would like to be able to add a bookable resource.
