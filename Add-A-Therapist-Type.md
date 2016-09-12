@@ -8,6 +8,8 @@ A new type of therapist is added to the system
 
 Every MS Therapy Centre offers different types of therapy which are offered by therapists.  This allows us to define a user as a type of therapist.
 
+Therapists provide services to clients and need to be able to add notes to a client's record.  They are a unique class of user separate from administrators.  Each type of therapist can only edit/add notes for their type of therapy.
+
 ### Users
 
 Admin
