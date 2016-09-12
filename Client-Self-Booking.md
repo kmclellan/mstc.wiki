@@ -1,0 +1,31 @@
+## Use Case: Client Self Booking
+
+### Summary
+
+Client user logs into application over the internet, or locally, to manage their own bookings.
+
+### Rationale
+
+Most people now have access to the internet at home and on their phones.  Centre man hours can be reduced by clients making and managing their own bookings.  Many people would prefer to be able to manage their own bookings themselves rather than having to go through a member of staff.
+
+### Users
+
+Client
+
+### Preconditions
+
+Therapy centre should have a static IP address that can be given a DNS record (CNAME or A record) so that clients can connect to the web server in the centre (only port 80 needs to be forwarded to the server from the router/firewall).
+
+### Basic Course of Events
+
+1. Client log into the application
+1. Client is taken to a customer account page which displays their current bookings.  Bookings can be listed or shown in a grid (default chosen by client?).  Grid would be a calendar week that can be scrolled forwards and backwards.  Days in the past would be fainter.
+1. Client selects "Make New Booking" and they are asked which type of therapy they would like to make a booking for (their most popular type should appear at the top) which they select.
+1. Client is then given a calendar view (scrollable week) with available sessions (unavailable session would be greyed out, selecting one would give a reason why it is unavailable).  Client picks an available session.
+1. They are asked to confirm that they want to book "x therapy on the DATE at TIME", they confirm and the booking is saved.
+
+### Alternative Paths
+
+### Postconditions
+
+### Related User Stories
