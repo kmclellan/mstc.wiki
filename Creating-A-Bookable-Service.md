@@ -37,3 +37,12 @@ None
 ### Postconditions
 
 The list of bookable services is updated.  The new service can now be booked just like any other.
+
+### Related User Stories
+
+As an admin user I would like to be able to create a bookable service.
+ 1. System should suggest previously removed services.
+ 1. Resources may need to be reserved for the service (one or many).
+
+As an admin user I would like to be able to remove a bookable service.
+ 1. This does not delete the history of the service.
