@@ -49,6 +49,7 @@ As an admin user I would like to be able to create a bookable service.
  1. Resources may need to be reserved for the service (one or many).
  1. The service may be for a specific type of therapy (see Therapist type).
  1. A specific therapist user may need to be reserved for the service (one or many).
+ 1. Cost of the each service should be calculated automatically but can be tweaked (in groups or individually) with a supplemental charge or subsidy (a negative charge).
 
 As an admin user I would like to be able to remove a bookable service.
  1. This does not delete the history of the service.
