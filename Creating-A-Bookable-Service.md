@@ -21,14 +21,18 @@ User must be logged in and an Admin
 ### Basic Course of Events
 
 1. User goes to service administration area.
-2. Adds a service. e.g. Physio Circuit
-3. Adds resources required by service. (if any)
-4. Adds resources which can be used by service. (if any - at least one resource must be selected in either step 3 or 4)
-5. Creates timetable.  NB Double booking of resources is not allowed.
+1. Adds a service. e.g. Physio Circuit
+1. Adds therapist(s) required by service. (if any)
+1. Adds resource(s) required by service. (if any)
+1. Adds resources which can be used by service. (if any - at least one resource must be selected in either step 3 or 4)
+1. Adds a chargeable hourly rate for the service. (can be negative - i.e. a subsidised service.)
+1. Creates timetable.  NB Double booking of resources is not allowed.
  1. First time slot, Select recurrence frequency (daily, weekly, fortnightly, monthly), select day(s) of week/month, select start time, end time.  Select resource(s) (must be available).
  2. Add additional time slots as required.
-6. Set review date for timetable.
-7. Set end date for timetable. (optional)
+1. User is presented with a table of charges for each time slot (time slots are presented in groups of indentical length).  The charge is the sum of the hourly charges for the resources, therapists, and service multiplied by the hours of the time slot.  The cost of the service can be tweaked as required for each time slot group.  Groups can be expanded and sub groups can be selected (by day of week, time of day, or even individually) and a separate supplemental charge or subsidy (a negative charge) can be provided to tweak the cost of the service.
+1. Set review date for timetable.
+1. Set end date for timetable. (optional)
+
 
 ### Alternative Paths
 
