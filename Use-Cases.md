@@ -18,7 +18,7 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 
 * [[Creating A Bookable Resource]]
 * [[Creating A Bookable Service]]
-* [[Add A Therapist Type]], [[Remove A Therapist Type]]
+* [[Add A Therapy/Type of Therapist]], [[Remove A Therapist Type]]
 * [[Add A Therapist]], [[Remove A Therapist]]
 * [[Booking A Resource]]
 * [[Booking A Service]], [[Cancelling A Client Booking]]
