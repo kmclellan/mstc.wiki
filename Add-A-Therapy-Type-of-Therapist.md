@@ -1,12 +1,12 @@
-## Use Case: Add A Therapist Type
+## Use Case: Add A Therapy/Type of Therapist
 
 ### Summary
 
-A new type of therapist is added to the system
+A new Therapy/Type of Therapist is added to the system
 
 ### Rationale
 
-Every MS Therapy Centre offers different types of therapy which are offered by therapists.  This allows us to define a user as a type of therapist.
+Every MS Therapy Centre offers different types of therapy which are offered by therapists.  This will allow us to define a user as a therapist for the particular therapy.
 
 Therapists provide services to clients and need to be able to add notes to a client's record.  They are a unique class of user separate from administrators.  Each type of therapist can only edit/add notes for their type of therapy.
 
@@ -28,8 +28,9 @@ Admin
 
 ### Related User Stories
 
-As an admin user I would like to be able to add a therapist type.
+As an admin user I would like to be able to add a therapy/type of therapist to the system.
  1. System should suggest previously removed types of therapy/therapist.
 
-As an admin user I would like to be able to remove a therapist type.
- 1. This does not delete any history of the related to the type of therapist.
+As an admin user I would like to be able to remove a therapy/type of therapist.
+ 1. This does not delete any history of the related to the therapy.
+ 1. There might not be any need for this story as a therapy cannot be offered if no user provides it.
