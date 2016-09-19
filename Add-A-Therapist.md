@@ -30,8 +30,7 @@ Therapists provide services to clients and need to be able to add notes to a cli
 
 ### Related User Stories
 
-As an admin user I would like to be able to make a user a therapist (for a specific therapy).
+1. As an admin user I would like to be able to make a user a therapist (for a specific therapy).
 
-As an admin user I would like to be able to remove a therapy/type of therapist from a user's details.
-
-1. This does not delete any history related to the therapy that was provided by a user.
+1. As an admin user I would like to be able to remove a therapy/type of therapist from a user's details.
+ 1. This does not delete any history related to the therapy that was provided by a user.
