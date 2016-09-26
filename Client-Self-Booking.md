@@ -38,3 +38,5 @@ Therapy centre should have a static IP address that can be given a DNS record (C
 1. As an client user I would like to be able to remove or cancel a service booking for myself.
  1. A reason should be given.
  1. System should suggest previous reasons (perhaps a list that is easy to select from).
+ 3. Clients may be expected to pay for their appointment if they cancel at short notice and for certain reasons.
+ 4. Last minute cancellations that are moved to available time slots later the same day, for the same service, should be forgiven.
