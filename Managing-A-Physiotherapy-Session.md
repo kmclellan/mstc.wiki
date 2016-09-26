@@ -19,3 +19,7 @@ Physiotherapist
 ### Alternative Paths
 
 ### Postconditions
+
+### Related User Stories
+
+1. As a Therapist user I would like to be able to manage a therapy session for a user client.
