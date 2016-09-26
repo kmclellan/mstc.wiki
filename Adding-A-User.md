@@ -4,6 +4,8 @@
 
 An Admin adds a new user to the system.
 
+https://github.com/kmclellan/mstc/wiki/User-Types-and-Required-User-Information
+
 ### Rationale
 
 Not every new user is a client so some new users will need to be added in a different way to clients which use a wizard.
