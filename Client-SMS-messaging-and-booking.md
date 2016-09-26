@@ -62,3 +62,20 @@ Alternatively, client could just text "booking" and the system would give them o
 ### Alternative Paths
 
 ### Postconditions
+
+### Related User Stories
+
+1. The application should be able to send and receive SMS messages through an android phone connected to the local network.
+
+1. As an admin user I would like to be able to send a user an SMS message.
+ 1. Should be able to select a time for the message to be sent.
+
+1. As an admin user I would like to be able to read SMS messages sent by the system.
+
+1. As a client user I should be able to make a booking by SMS.
+1. As a client user I would like to be able to cancel a booking by SMS.
+1. As a client user I would like to be able to receive SMS reminders of my bookings.
+1. As a client user I would like to be able to receive summaries of my bookings by SMS.
+1. As a client user I would like to be able to tell the centre that I am going to be late for a booking by SMS.
+ 1. Relevant Therapist user/Oxygen Session User should be notified.
+ 1. A logged in Admin User should be notified.
