@@ -14,13 +14,20 @@ Clients should be polled regularily for their feedback on the services that they
 
 ### Basic Course of Events
 
-1. Admin creates a poll/survery with an introduction, questions and answer choices (including text fields)(all are optional). 
+1. Admin creates a poll/survey with an introduction, questions and answer choices (including text fields)(all are optional). 
 2. Sets sending criteria.  E.g. time since registration, time since last session of x, after nth session of x, date (single or recurring).
 3. Admin can view pending polls, recent feedback, amalgamated results of polls...
 
 ### Alternative Paths
 
 ### Postconditions
+
+### Related User Stories
+
+1. As an admin user I would like to be able to create a survey/poll for users.
+ 1. Users are sent an email with a link to the poll/survey.
+
+1. As an admin user I would like to be able to review the results of user surveys.
 
 ### Notes
 
