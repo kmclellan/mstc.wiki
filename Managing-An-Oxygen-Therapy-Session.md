@@ -38,6 +38,10 @@ None.
 
 The session is recorded.
 
+### Related User Stories
+
+1. As an Oxygen Session user I would like to be able to manage an oxygen therapy session.
+
 ### Notes
 
 Should the safetly checklist wizard be hard coded into the app or should it be stored in the database?  Initial inclination is to hard code it but this would make updating it difficult for most non programmers and modifying it difficult for other centres with different needs.
