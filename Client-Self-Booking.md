@@ -29,3 +29,12 @@ Therapy centre should have a static IP address that can be given a DNS record (C
 ### Postconditions
 
 ### Related User Stories
+
+1. As an client user I would like to be able to book a service for myself locally or over the internet.
+ 1. Should be able to easily book more than one time slot.
+ 1. Should be able to easily repeat previous bookings.
+ 1. Some client types may be restricted in the number of bookings that they can make.
+
+1. As an client user I would like to be able to remove or cancel a service booking for myself.
+ 1. A reason should be given.
+ 1. System should suggest previous reasons (perhaps a list that is easy to select from).
