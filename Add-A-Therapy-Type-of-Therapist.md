@@ -28,9 +28,9 @@ Admin
 
 ### Related User Stories
 
-As an admin user I would like to be able to add a therapy/type of therapist to the system.
+[#12](../issues/12) As an admin user I would like to be able to add a therapy/type of therapist to the system.
  1. System should suggest previously removed types of therapy/therapist.
 
-As an admin user I would like to be able to remove a therapy/type of therapist.
+[#13](../issues/13) As an admin user I would like to be able to remove a therapy/type of therapist.
  1. This does not delete any history of the related to the therapy.
  1. There might not be any need for this story as a therapy cannot be offered if no user provides it.
