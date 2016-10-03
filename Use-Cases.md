@@ -18,7 +18,7 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 
 * [[Creating A Bookable Resource]] --- [#6](../issues/6) [#7](../issues/7) [#8](../issues/8)
 * [[Creating A Bookable Service]] --- [#9](../issues/) [#10](../issues/10)
-* [[Flexible Bookable Service]]
+* [[Flexible Bookable Service]] (to be completed)
 * [[Add A Therapy/Type of Therapist]], [[Remove A Therapist Type]] --- [#12](../issues/12) [#13](../issues/13)
 * [[Add A Therapist]], [[Remove A Therapist]] --- [#14](../issues/1) [#15](../issues/1)
 * [[Booking A Resource]] --- [#16](../issues/16) [#17](../issues/17)
