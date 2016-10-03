@@ -38,11 +38,11 @@ A resource is booked for a client.
 
 ### Related User Stories
 
-1. As an admin user I would like to be able to book a resource for a user.
+[#16](../issues/16)  As an admin user I would like to be able to book a resource for a user.
  1. Should be able to easily book more than one time slot.
  1. Should be able to easily repeat previous bookings.
  1. Should be able to select a recurring schedule.
 
-1. As an admin user I would like to be able to cancel a resource booking.
+[#17](../issues/17)  As an admin user I would like to be able to cancel a resource booking.
  1. A reason should be given.
  1. System should suggest previous reasons (perhaps a list that is easy to select from).
