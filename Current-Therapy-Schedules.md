@@ -19,3 +19,5 @@ The Centre's website is delivered separately from the application so the applica
 ### Postconditions
 
 ### Related User Stories
+
+* [#26](../issues/26) I would like to be able to display the time tables for the centre's services on the centre's external website.
