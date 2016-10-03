@@ -32,5 +32,5 @@ A new user is added to the system.
 
 ### Related User Stories
 
-1. As an admin user I would like to be able to add a new user to the system myself.
-1. As an admin user I would like to be able to invite a new user to add themselves to the system.
+* [#2](../issues/2) As an admin user I would like to be able to add a new user to the system myself.
+* [#3](../issues/3) As an admin user I would like to be able to invite a new user to add themselves to the system.
