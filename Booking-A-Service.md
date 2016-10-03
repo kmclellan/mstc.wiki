@@ -44,11 +44,11 @@ In case of full services: it would be good to know if a user would have booked a
 
 ### Related User Stories
 
-1. As an admin user I would like to be able to book a service for a user.
+[#18](../issues/18) As an admin user I would like to be able to book a service for a user.
  1. Should be able to easily book more than one time slot.
  1. Should be able to easily repeat previous bookings.
  1. Some client types may be restricted in the number of bookings that they can make.
 
-1. As an admin user I would like to be able to remove or cancel a service booking for a user.
+[#19](../issues/19) As an admin user I would like to be able to remove or cancel a service booking for a user.
  1. A reason should be given.
  1. System should suggest previous reasons (perhaps a list that is easy to select from).
