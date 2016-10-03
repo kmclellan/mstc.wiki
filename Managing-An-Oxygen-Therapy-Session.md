@@ -40,7 +40,7 @@ The session is recorded.
 
 ### Related User Stories
 
-1. As an Oxygen Session user I would like to be able to manage an oxygen therapy session.
+[#5](../issues/5)  As an Oxygen Session user I would like to be able to manage an oxygen therapy session.
 
 ### Notes
 
