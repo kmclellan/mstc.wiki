@@ -33,7 +33,7 @@ Admin users are notified by email that a new client has completed the registrati
 
 ### Related User stories
 
-#3 As an admin user I would like to be able to invite a new user to add themselves to the system. 
-#22 As a new client user I would like to be able to add myself to the system from home if invited by an admin.
-#23 As an admin user I would like to be able to add client details to a user.
-#24 As an admin user I would like to be able to add a new client user to the system by giving them a tablet and having them enter their details themselves.
+* [#3](../issues/3) As an admin user I would like to be able to invite a new user to add themselves to the system. 
+* [#22](../issues/22) As a new client user I would like to be able to add myself to the system from home if invited by an admin.
+* [#23](../issues/23) As an admin user I would like to be able to add client details to a user.
+* [#24](../issues/24) As an admin user I would like to be able to add a new client user to the system by giving them a tablet and having them enter their details themselves.
