@@ -16,35 +16,35 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 
 ## Use Cases
 
-* [[Creating A Bookable Resource]] [#6](../issues/6) [#7](../issues/7) [#8](../issues/8)
-* [[Creating A Bookable Service]] [#9](../issues/) [#10](../issues/10)
-* [[Add A Therapy/Type of Therapist]], [[Remove A Therapist Type]] [#12](../issues/12) [#13](../issues/13)
-* [[Add A Therapist]], [[Remove A Therapist]] [#14](../issues/1) [#15](../issues/1)
-* [[Booking A Resource]] [#16](../issues/16) [#17](../issues/17)
-* [[Booking A Service]], [[Cancelling A Client Booking]] [#18](../issues/18) [#19](../issues/19)
-* [[Client Self Booking]], [[Client Self Cancelling]] (via internet or on site with a tablet) [#20](../issues/20) [#21](../issues/21)
+* [[Creating A Bookable Resource]] <span style="color:red">-</span> [#6](../issues/6) [#7](../issues/7) [#8](../issues/8)
+* [[Creating A Bookable Service]] - [#9](../issues/) [#10](../issues/10)
+* [[Add A Therapy/Type of Therapist]], [[Remove A Therapist Type]] - [#12](../issues/12) [#13](../issues/13)
+* [[Add A Therapist]], [[Remove A Therapist]] - [#14](../issues/1) [#15](../issues/1)
+* [[Booking A Resource]] - [#16](../issues/16) [#17](../issues/17)
+* [[Booking A Service]], [[Cancelling A Client Booking]] - [#18](../issues/18) [#19](../issues/19)
+* [[Client Self Booking]], [[Client Self Cancelling]] (via internet or on site with a tablet) - [#20](../issues/20) [#21](../issues/21)
 * [[Client Polls and Surveys]]
 * [[Client SMS messaging and booking]]
-* [[Managing An Oxygen Therapy Session]] [#5](../issues/5)
+* [[Managing An Oxygen Therapy Session]] - [#5](../issues/5)
 * [[Managing A Physiotherapy Session]] (to be completed)
 * [[Oxygen Therapy Session Logs]] (to be completed)
 * [[Oxygen Therapy Session Analysis]] (to be completed)
-* [[Adding A User]], [[Removing A User]] [#2](../issues/2) [#3](../issues/2)
-* [[Adding A Client]], [[Removing A Client]] [#3](../issues/3) [#22](../issues/22) [#23](../issues/23) [#24](../issues/2)
-* [[Adding An Oxygen Session User]], [[Removing An Oxygen Session User]]
+* [[Adding A User]], [[Removing A User]] - [#2](../issues/2) [#3](../issues/2)
+* [[Adding A Client]], [[Removing A Client]] - [#3](../issues/3) [#22](../issues/22) [#23](../issues/23) [#24](../issues/2)
+* [[Adding An Oxygen Session User]], [[Removing An Oxygen Session User]] - [#11](../issues/11)
 * [[Oxygen Session User Exam]] (just an idea)
 * [[Adding A Form Letter]]
 * [[GP Letter for Oxygen Therapy]] (to be completed)
 * [[GP Letter for Physiotherapy]] (to be completed)
 * [[Adding A Donor]] (Not a type of application user - like a CRM for donors)
-* [[Managing Client Records]] [#25](../issues/25)
+* [[Managing Client Records]] - [#25](../issues/25)
 * [[Manage Client Physiotherapy Record]]
 * [[Client Payments and Receipts]]
 * [[Recording a Donation]]
 * [[Usage Reports]]
 * [[Signing Into Building]] (Visitor Management)
 * [[Emergencies]]
-* [[Current Therapy Schedules]] [#26](../issues/26)
+* [[Current Therapy Schedules]] - [#26](../issues/26)
 * [[Social Networking]]
 * [[]]
 
