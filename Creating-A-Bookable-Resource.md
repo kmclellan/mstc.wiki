@@ -34,11 +34,11 @@ The list of bookable resources is updated.  The new resource can now be booked j
 
 ### Related User Stories
 
-1. As an admin user I would like to be able to add a bookable resource.
+1. [#6](../issues/6) As an admin user I would like to be able to add a bookable resource.
  1. System should suggest previously removed resources.
  1. Resource should be given a chargeable hourly rate.
 
-1. As an admin user I would like to be able to remove a bookable resource.
+1. [#7](../issues/7) As an admin user I would like to be able to remove a bookable resource.
  1. This does not delete the history of the resource.
 
-1. As an admin user I would like to be able to update the chargeable hourly rates of resources easily.
+1. [#8](../issues/8) As an admin user I would like to be able to update the chargeable hourly rates of resources easily.
