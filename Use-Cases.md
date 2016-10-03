@@ -27,8 +27,8 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 * [[Client SMS messaging and booking]]
 * [[Managing An Oxygen Therapy Session]]
 * [[Managing A Physiotherapy Session]] (to be completed)
-* [[Oxygen Therapy Session Logs]]
-* [[Oxygen Therapy Session Analysis]]
+* [[Oxygen Therapy Session Logs]] (to be completed)
+* [[Oxygen Therapy Session Analysis]] (to be completed)
 * [[Adding A User]], [[Removing A User]]
 * [[Adding A Client]], [[Removing A Client]]
 * [[Adding An Oxygen Session User]], [[Removing An Oxygen Session User]]
