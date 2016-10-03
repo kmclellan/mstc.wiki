@@ -47,3 +47,7 @@ Client User Logged In
 
 1. Client records now have an optional historical view (previous versions with dates?).
 2. If a client record is changed by the client then an admin is notified by email which fields the client changed.  The new and old information remains in the secure system and IS NOT sent in the email.
+
+### Related User Stories
+
+[#25](..issues/25) As an admin I would like to be able to manage a client's record.
