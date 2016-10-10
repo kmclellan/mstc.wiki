@@ -48,6 +48,7 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
  * Diagnosis Date (for each illness?)
  * NHS No.
  * GP (name & contact details)
+ * Other professionals (Name, contact details, reason, what they do)
  * Referal Type
  * Gender
  * Birth Date
