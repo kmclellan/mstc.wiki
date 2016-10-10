@@ -52,6 +52,7 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 * [[Auto Backups]] (to be completed)
 * [[Admin Payment Review]] (to be completed)
 * [[Client Protocol Assessment]] (to be completed)
+* [[Block Bookings for Clients]] (to be completed)
 * [[]]
 
 ----------
