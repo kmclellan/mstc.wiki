@@ -53,11 +53,9 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
  * Birth Date
  * Wheelchair User
  * Wheelchair Width - admin defined, probably between 1 and 3 (fractions allowed). Must be assessed and defined by admin if client is a wheelchair user before client can book an oxygen therapy session.
- * Evaluation Status (Oxygen Therapy) (Not user modifiable)
- * Protocol applicable to client (Oxygen Therapy) (Not user modifiable)
  * Client Medical Record reviewed by admin (date and person)
  * Next Review date (necessary? Use User review date?)
- * Notes for Oxygen Session Users
+ * Notes for Oxygen Session Users (see "Oxygen Therapy Record - Issues" below)
  * Notes for each type of therapist or for each service used
 * Physiotherapy Record
  * Physiotherapy Problems (Client Viewable)
@@ -66,6 +64,14 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
  * Assigned Physiotherapist (Client Viewable)
  * Therapist's Notes (Client Viewable?)
  * Physiotherapy History
+* Oxygen Therapy Record
+ * Evaluation Status (Oxygen Therapy) (Not user modifiable)
+ * Protocol applicable to client (Oxygen Therapy) (Not user modifiable)
+ * Mask size
+ * Own mask (yes/no)
+ * Post protocol evaluation
+ * Issues (notes by operators with a time limit e.g. Ear problems)
+ * Freeflow (yes/no)
 
 ### Volunteer
 
