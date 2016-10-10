@@ -49,6 +49,7 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 * [[Current Therapy Schedules]] --- [#26](../issues/26)
 * [[Social Networking]]
 * [[Admin Reminders]] (to be completed)
+* [[Auto Backups]] (to be completed)
 * [[]]
 
 ----------
