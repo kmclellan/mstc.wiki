@@ -22,4 +22,4 @@ Initial protocols for oxygen therapy follow a fixed course.  When a client start
 
 ### Notes
 
-Clients are normally restricted to making no more than 8 bookings in total at a time. 
+Clients are normally restricted to making no more than 8 bookings - in total - at a time. 
