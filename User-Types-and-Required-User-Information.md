@@ -45,6 +45,8 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
 * Services Used
 * Language spoken
  * Name of translator(s)
+* If a minor names of parents or guardians.
+* Names of carers (if applicable) and contact numbers
 * Medical Record
  * Diagnosis/Illnesses
  * Diagnosis Date (for each illness?)
@@ -54,7 +56,6 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
  * Referal Type
  * Gender
  * Birth Date
-  * If a minor names of parents or guardians.
  * Wheelchair User
  * Wheelchair Width - admin defined, probably between 1 and 3 (fractions allowed). Must be assessed and defined by admin if client is a wheelchair user before client can book an oxygen therapy session.
  * Client Medical Record reviewed by admin (date and person)
