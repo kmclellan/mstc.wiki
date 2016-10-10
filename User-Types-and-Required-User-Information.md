@@ -72,6 +72,8 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
  * Protocol applicable to client (Oxygen Therapy) (Not user modifiable)
  * Mask size
  * Own mask (yes/no)
+ * Help with mask required (yes/no)
+ * Big chair required (yes/no)
  * Post protocol evaluation
  * Issues (notes by operators with a time limit e.g. Ear problems)
  * Freeflow (yes/no)
