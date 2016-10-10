@@ -30,6 +30,8 @@ See: https://github.com/kmclellan/mstc/blob/master/doc/Oxygen%20Session.txt
 
 1. Depressurisation checks.
 
+1. See notes below.
+
 ### Alternative Paths
 
 None.
@@ -45,3 +47,7 @@ The session is recorded.
 ### Notes
 
 Should the safetly checklist wizard be hard coded into the app or should it be stored in the database?  Initial inclination is to hard code it but this would make updating it difficult for most non programmers and modifying it difficult for other centres with different needs.
+
+Client alerts - click/hover for more information (see client Oxygen Therapy Record - Issues).
+
+Show client mask size.
