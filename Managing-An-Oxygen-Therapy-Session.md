@@ -46,8 +46,10 @@ The session is recorded.
 
 ### Notes
 
-Should the safetly checklist wizard be hard coded into the app or should it be stored in the database?  Initial inclination is to hard code it but this would make updating it difficult for most non programmers and modifying it difficult for other centres with different needs.
+1. Should the safetly checklist wizard be hard coded into the app or should it be stored in the database?  Initial inclination is to hard code it but this would make updating it difficult for most non programmers and modifying it difficult for other centres with different needs.
 
-Client alerts - click/hover for more information (see client Oxygen Therapy Record - Issues).
+1. Client alerts - click/hover for more information (see client Oxygen Therapy Record - Issues).
 
-Show client mask size.
+1. Show client mask size.
+
+1. Need to be able to abort a session, restart a session, restart a session for a reduced time.
