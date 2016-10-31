@@ -8,6 +8,8 @@ There are over 50 independent charity therapy centres for people with MS across 
 
 Initially created for the [MS Therapy Centre Lothian](http://www.mstc-lothian.org.uk/) which is part of a network of  Multiple Sclerosis National Therapy Centres [Multiple Sclerosis National Therapy Centres](http://www.msntc.org.uk/index.php).
 
+[[Please get involved]]!  Could you spare some time?  Perhaps only an hour or two?  Are you interested in supporting this project but would like to know more so that you can be sure it is the right fit for you? [[Please click here|Please get involved]] for more information and, hopefully, I'll be able to convince you to get involved. :-)
+
 ## Introduction to this Wiki
 
 This is the developer wiki, aimed primarily at people who are interested in contributing to the MSTC project (or for current developers trying to fix their broken installation).
