@@ -13,6 +13,8 @@ hyperbaric oxygen therapy - which can significantly alleviate some of the main s
 
 The centre runs on a very tight budget and costs around £250,000 per year to run - most of which comes from fund raising and small donations.  The centre only asks clients for £13 per session of hyperbaric oxygen therapy which just about covers the cost of oxygen and nothing else.  Because most people with long term conditions are on tight budgets themselves, this means that most can afford to contribute towards their therapy.  As most clients require one to two sessions per week asking anything more than this would generally make the therapy prohibitively expensive.
 
+The centre is managed by three full time members of staff, four part time, 19 volunteers and 11 trustees.
+
 As a user/client of the centre I enjoy the camaraderie, open friendly atmosphere, understanding and sense of community that the centre provides.  It really has made a significant difference in my life.
 
 ## Other Centres
