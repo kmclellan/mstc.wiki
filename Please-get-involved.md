@@ -15,7 +15,7 @@ The centre runs on a very tight budget and costs around £250,000 per year to ru
 
 The centre is managed by three full time members of staff, four part time, 19 volunteers and 11 trustees.
 
-As a user/client of the centre I enjoy the camaraderie, open friendly atmosphere, understanding and sense of community that the centre provides.  It really has made a significant difference in my life.
+As a user/client of the centre I enjoy the camaraderie, open friendly atmosphere, understanding and sense of community that the centre provides.  It really has made a significant difference in my life which is not only why I volunteer myself but why I am actually able to volunteer.
 
 ## Other Centres
 
