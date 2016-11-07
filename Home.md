@@ -6,7 +6,7 @@ Multiple Sclerosis Therapy Centre Client and Resource Management with Therapy Se
 
 There are over 50 independent charity therapy centres for people with MS across the UK.  They provide treatments for people with MS and other illnesses such as Hyperbaric Oxygen Therapy, Physiotherapy, Pilates, Yoga, Acupuncture, Massage, Aroma Therapy, Reiki... the list goes on.  Each centre provides it's own unique range of services but they all have a similar requirement for an integrated solution to managing resources, bookings, and client details.  This project aims to provide these centres with such a system.
 
-Initially created for the [MS Therapy Centre Lothian](http://www.mstc-lothian.org.uk/) which is part of a network of  Multiple Sclerosis National Therapy Centres [Multiple Sclerosis National Therapy Centres](http://www.msntc.org.uk/index.php).
+Initially created for the [MS Therapy Centre Lothian](http://www.mstc-lothian.org.uk/) which is part of a network of  [Multiple Sclerosis National Therapy Centres](http://www.msntc.org.uk/index.php).
 
 [[Please get involved]]!  Could you spare some time?  Perhaps only an hour or two?  Are you interested in supporting this project but would like to know more so that you can be sure it is the right fit for you? [[Please click here|Please get involved]] for more information and, hopefully, I'll be able to convince you to get involved. :-)
 
