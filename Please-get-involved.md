@@ -24,3 +24,7 @@ There are over 50 [charitable independent MS therapy centres](http://www.msthera
 ## My Hopes
 
 My plan for this project is to create an IT resource for the MS Therapy Centre Lothian that actually meets their needs, makes their lives (and their clients' lives) easier, reduces their work load, and allows them to run the centre more efficiently.  My hope is that once it becomes usable other centres will adopt it, benefit from it, and provide feedback so that it becomes not only the best solution for all their combined requirements but an inherently affordable solution for a group of charities that run on increasingly tight budgets.
+
+## Developers of All Experience Levels Welcome!
+
+I welcome developers regardless of experience.  Even if you are new to Ruby on Rails there is a surprisingly large amount of things that you can do to contribute to the project.  Communication is the key.  Just get in touch (via the google group mstc-app: mstc-app@googlegroups.com or https://groups.google.com/d/forum/mstc-app) and we will find something that you can do which both interests you and advances the project forward.  If you need any help or advice then I am more then happy to add it to the wiki.  Just let me know!
