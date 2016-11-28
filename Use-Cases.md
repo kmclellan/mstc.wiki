@@ -53,6 +53,9 @@ Related: [[Little Extras]], [[User Types and Required User Information]], [[Dele
 * [[Admin Payment Review]] (to be completed)
 * [[Client Protocol Assessment]] (to be completed)
 * [[Block Bookings for Clients]] (to be completed)
+* [[Connecting With Other Centres]] (to be completed)
+* [[Client Booking at Other Centres]] (to be completed)
+* [[Map of Connected Centres]] (to be completed)
 * [[]]
 
 ----------
