@@ -9,3 +9,5 @@
 [[Developer Resources]]
 
 [[Use Cases]]
+
+[[Hardware Requirements]]
