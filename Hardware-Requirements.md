@@ -18,7 +18,7 @@ If you decide to host the application yourself on site, and you want to connect 
 
 ## For the network
 
-If you want to connect the application to the internet then you need a modem, DHCP server and firewall (frequently known as a router).  Many ISPs will provide you with one box that does all three plus Wi-Fi.  
+If you want to connect the application to the internet then you need a modem, DHCP server and firewall.  Many ISPs will provide you with one box that does all three plus Wi-Fi (frequently known as a router).  
 
 If you do not want to connect the application to the internet then you will need a DHCP server (it gives devices on the local network addresses so that they can communicate with each other).  An old modem/router can be used for this.
 
