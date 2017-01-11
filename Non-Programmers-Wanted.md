@@ -1,6 +1,6 @@
 # Not A Programmer But Would Still Like to Help?
 
-## Lots Of Jobs To Do
+## There Are Lots Of Jobs To Do
 
 Not everything in a software project requires programmers. There are LOTS of jobs anyone can do and I would greatly appreciate help with this too.  Some of the roles that non programmers can do include (but are not limited to):
 
