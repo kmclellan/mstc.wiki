@@ -28,3 +28,7 @@ My plan for this project is to create an IT resource for the MS Therapy Centre L
 ## Developers of All Experience Levels Welcome!
 
 I welcome developers regardless of experience.  Even if you are new to Ruby on Rails there is a surprisingly large amount of things that you can do to contribute to the project.  Communication is the key.  Just get in touch (via the google group mstc-app: mstc-app@googlegroups.com or https://groups.google.com/d/forum/mstc-app) and we will find something that you can do which both interests you and advances the project forward.  If you need any help or advice then I am more then happy to add it to the wiki.  Just let me know!
+
+## Non Programmers Are Also Wanted
+
+Not everything in a software project requires programmers.  There are LOTS of jobs anyone can do.  This is such an important aspect of a project that I have even devoted a page to it: [[Non Programmers Wanter]].
