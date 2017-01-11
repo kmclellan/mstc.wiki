@@ -2,7 +2,7 @@
 
 _links to [gem] project page, relevant railscasts, others_
 
-Added to Reservations/[branch_name] branch on [date] by @[user] in order to [why we have it].
+Added to mstc/[branch_name] branch on [date] by @[user] in order to [why we have it].
 
 ## Where / How we use it
 
