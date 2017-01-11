@@ -6,7 +6,7 @@ Not everything in a software project requires programmers. There are LOTS of job
 
 * User Interface / User Experience
 * Design
-* Graphic designer
+* Graphic design
 * Liaison
 * Project Manager
 * Use Case Writer
@@ -35,7 +35,7 @@ Are you particular about how well a web page works for the end user and not just
 
 Are you interested in how things work and flow on a page?  This is where design comes in. 
 
-### Graphic designers
+### Graphic design
 
 Do you feel up to searching the web for copyright free images and icons that the project can use?  Are you artistic?  Can you draw, create graphic images, or Photoshop pictures?  Every software project makes use of the occasional image in order to make it look better or simplify something (a picture can say a thousand words).
 
@@ -87,7 +87,7 @@ Sometimes even open source apps need to raise money.  Even if it is only to buy 
 
 Once the application actually has some features (I am writing this in Jan 2017) it will need to be tested.  It is notoriously difficult for programmers to test their own work because they know how to use it correctly and find it very difficult to work out how to use it incorrectly.  For that we need any one who can go to a website and try to abuse a demo app and then report back on the issues they have with the software.
 
-### Translators
+### Translator
 
 I am not expecting multi-lingual versions of the mstc-app - it is just a common role for a non programmer in software development.  
 
