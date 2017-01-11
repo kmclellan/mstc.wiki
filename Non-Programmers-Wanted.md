@@ -89,7 +89,9 @@ Once the application actually has some features (I am writing this in Jan 2017) 
 
 ### Translators
 
-I am not expecting multi-lingual versions of the mstc-app - it is just a common role for a non programmer in software development.  This heading is actually a way for me to ask you to think about your strengths and skills.  Could you apply any of them to software development?  Have a look through the wiki and the [[Use Cases]].  Get a feel for the app.  Is there a job/role that I have missed - especially one that you would like to help with?  Sometimes even a 10 minute contribution by someone knowledgeable can save a noob (i.e. me) hours.  
+I am not expecting multi-lingual versions of the mstc-app - it is just a common role for a non programmer in software development.  
+
+This heading is actually a way for me to ask you to think about your strengths and skills.  Could you apply any of them to software development?  Have a look through the wiki and the [[Use Cases]].  Get a feel for the app.  Is there a job/role that I have missed - especially one that you would like to help with?  Sometimes even a 10 minute contribution by someone knowledgeable can save a noob (i.e. me) hours.  
 
 Every little bit really does help!
 
