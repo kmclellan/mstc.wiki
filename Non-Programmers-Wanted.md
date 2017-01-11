@@ -14,7 +14,7 @@ Not everything in a software project requires programmers. There are LOTS of job
 * [System Administrator](#system-administrator)
 * [Documentation / Technical Writing](#documentation--technical-writing)
 * [Recruitment](#recruitment)
-* [Promotion](#promotion-ie-sales)
+* [Promotion](#promotion-aka-sales)
 * [Fund Raising](#fund-raising)
 * [Tester / Bug-submitter](#tester--bug-submitter)
 * [Translator](#translator)
@@ -75,7 +75,7 @@ Few modern applications are as easy to use as an old Nokia phone.  The more comp
 
 Fancy volunteering to get volunteers?  The more the merrier! 
 
-### Promotion (i.e. Sales)
+### Promotion (aka. Sales)
 
 Unlike normal apps, free open source apps can't be sold but they do need to be promoted!  No point in having an app with all the bells and whistles if no one uses it.  Someone needs to tell the target audience!  If we can expand that target audience and help even more organisations with similar needs then all the better!
 
