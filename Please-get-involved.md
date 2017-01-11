@@ -31,4 +31,4 @@ I welcome developers regardless of experience.  Even if you are new to Ruby on R
 
 ## Non Programmers Are Also Wanted
 
-Not everything in a software project requires programmers.  There are LOTS of jobs anyone can do.  This is such an important aspect of a project that I have even devoted a page to it: [[Non Programmers Wanter]].
+Not everything in a software project requires programmers.  There are LOTS of jobs anyone can do.  This is such an important aspect of a project that I have even devoted a page to it: [[Non Programmers Wanter]].  My list of non programmer jobs is probably worth reading by developers too.
