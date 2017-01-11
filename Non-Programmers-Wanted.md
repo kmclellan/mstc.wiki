@@ -6,7 +6,7 @@ Not everything in a software project requires programmers. There are LOTS of job
 
 * User Interface / User Experience
 * Design
-* Graphic designers
+* Graphic designer
 * Liaison
 * Project Manager
 * Use Case Writer
@@ -17,7 +17,7 @@ Not everything in a software project requires programmers. There are LOTS of job
 * Promotion
 * Fund Raising
 * Tester / Bug-submitter
-* Translators
+* Translator
 
 ## First Join the mailing list
 
