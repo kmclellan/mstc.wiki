@@ -4,20 +4,20 @@
 
 Not everything in a software project requires programmers. There are LOTS of jobs anyone can do and I would greatly appreciate help with this too.  Some of the roles that non programmers can do include (but are not limited to):
 
-* User Interface / User Experience
-* Design
-* Graphic design
-* Liaison
-* Project Manager
-* Use Case Writer
-* User Story Writer
-* System Administrator
-* Documentation / Technical Writing
-* Recruitment
-* Promotion
-* Fund Raising
-* Tester / Bug-submitter
-* Translator
+* [User Interface / User Experience](#user-interface--user-experience)
+* [Design](#design)
+* [Graphic design](#graphic-design)
+* [Liaison](#liaison)
+* [Project Manager](#project-manager)
+* [Use Case Writer](#use-case-writer)
+* [User Story Writer](#user-story-writer)
+* [System Administrator](#system-administrator)
+* [Documentation / Technical Writing](#documentation--technical-writing)
+* [Recruitment](#recruitment)
+* [Promotion](#promotion-ie-sales)
+* [Fund Raising](#fund-raising)
+* [Tester / Bug-submitter](#tester--bug-submitter)
+* [Translator](#translator)
 
 ## First Join the mailing list
 
