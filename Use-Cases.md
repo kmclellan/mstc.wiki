@@ -2,7 +2,7 @@
 
 This project uses **'use cases'** and [[User Stories]] for the development of features.  The use cases are listed below and user stories are managed with the [Github issues](https://github.com/kmclellan/mstc/issues/).
 
-If you are new to use cases and would like to know how use cases work then please so our [[Introduction To Use Cases for Users]].  [[User Stories]] are a great way to develop a project through agile techniques.  Their biggest strength is that they promote active discussion.  However, for this project **use cases** have been a practical way to develop feature requirements due to limitations in our initial ability to discuss potential **user stories**.  In effect they have allowed us to develop feature requirements and an overview of the application in preparation for active programming/development with **user stories**.  
+If you are new to use cases and would like to know how use cases work then please so our [[Introduction To Use Cases for Users]].  [[User Stories]] are a great way, and the normal way, to develop a project through agile techniques.  Their biggest strength is that they promote active discussion.  However, for this project **use cases** have been a practical way to develop feature requirements due to limitations in our initial ability to discuss potential **user stories**.  In effect they have allowed us to develop feature requirements and an overview of the application in preparation for active programming/development with **user stories**.  
 
 The **use cases** here are intended as a guide for the future of the application and the basis of **user stories** but not as a replacement nor as a binding restriction on **user stories**.
 
