@@ -2,15 +2,15 @@ So, you want to contribute to the MSTC app?  Most of the following can also be f
 
 ## On This Page
 - [Installing MSTC locally for Development](#installing-mstc-locally-for-development)
- - [Requirements](#requirements)
- - [Stories/Issues/Tickets](#storiesissuestickets)
+  * [Requirements](#requirements)
+  * [Finally](#finally)
 - [Installing MSTC on Heroku](#installing-mstc-on-heroku)
+- [Stories/Issues/Tickets](#storiesissuestickets)
 
 
 
-#Installing MSTC locally for Development
+Installing MSTC locally for Development
 -------------------------------
-
 ### Requirements
 
 Before you get started, the following needs to be installed:
@@ -52,7 +52,14 @@ bundle exec thin start
 
 Just point your browser to [```localhost:3000```](http://localhost:3000) to view your local development instance.
 
-### Stories/Issues/Tickets
+## Installing MSTC on Heroku
+
+```
+heroku run rails db:schema:load RAILS_ENV=production --app mstc
+heroku run rails db:migrate RAILS_ENV=production --app mstc
+```
+
+## Stories/Issues/Tickets
 
 The MSTC team works primarily using Github issues. Head on over to the [issues](https://github.com/kmclellan/mstc/issues) page and look for something you want to work on. (Or, if you have a feature idea/unknown bug, open a new issue!). Before you go ahead and make a new branch, be sure to check out the [project naming conventions](Conventions). 
 
@@ -60,4 +67,3 @@ Now that you've got a fresh branch named after your issue, get coding!
 
 You can find more useful developer resources in the sidebar ->
 
-# Installing MSTC on Heroku
