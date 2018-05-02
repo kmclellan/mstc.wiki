@@ -1,6 +1,14 @@
 So, you want to contribute to the MSTC app?  Most of the following can also be found in the [README](https://github.com/kmclellan/mstc).
 
-Installing MSTC locally for Development
+## On This Page
+- [Installing MSTC locally for Development](#installing-mstc-locally-for-development)
+ - [Requirements](#requirements)
+ - [Stories/Issues/Tickets](#storiesissuestickets)
+- [Installing MSTC on Heroku](#installing-mstc-on-heroku)
+
+
+
+#Installing MSTC locally for Development
 -------------------------------
 
 ### Requirements
@@ -51,3 +59,5 @@ The MSTC team works primarily using Github issues. Head on over to the [issues](
 Now that you've got a fresh branch named after your issue, get coding!
 
 You can find more useful developer resources in the sidebar ->
+
+# Installing MSTC on Heroku
