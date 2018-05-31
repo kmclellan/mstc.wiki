@@ -18,7 +18,7 @@ Oxygen session user
 
 1. Chamber pressurisation timer is started.  Three times can be displayed - countdown, count-up and an estimated finishing time (I don't know which would be most useful).
 1. Predicted pressures (in feet of water and in bar) could be displayed for 2ft/min and 3ft/min rates.
-1. [Oxygen Session File]{https://github.com/kmclellan/mstc/blob/master/doc/Oxygen%20Session.txt)
+1. [Oxygen Session File](https://github.com/kmclellan/mstc/blob/master/doc/Oxygen%20Session.txt)
 
 ### Alternative Paths
 
