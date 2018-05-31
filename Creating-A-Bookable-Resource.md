@@ -32,9 +32,8 @@ None
 
 The list of bookable resources is updated.  The new resource can now be booked just like any other.
 
-### External Resources
+### Potential External Resources
 
-Potential external resources:
  1. https://github.com/tandusrl/acts_as_bookable
  1. https://github.com/kunks001/bookable
  1. https://github.com/hardpixel/active-bookings
@@ -49,3 +48,11 @@ Potential external resources:
  1. This does not delete the history of the resource.
 
 * [#8](../issues/8) As an admin user I would like to be able to update the chargeable hourly rates of resources easily.
+
+### Related Use Cases
+
+ 1. (Creating A Bookable Service)
+ 1. (Booking A Resource)
+ 1. (Booking A Service)
+ 1. (Client Self Booking)
+ 1. (Flexible Bookable Service)
