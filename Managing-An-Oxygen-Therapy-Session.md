@@ -18,7 +18,7 @@ Oxygen Session user must be logged in
 
 ### Basic Course of Events
 
-See: https://github.com/kmclellan/mstc/blob/master/doc/Oxygen%20Session.txt
+See: [Oxygen Session](https://github.com/kmclellan/mstc/blob/master/doc/Oxygen%20Session.txt) (in the main repository) for details of a checklist that operators must use during pressurisation.
 
 1. Initiate Session, confirm clients present or absent, add clients if required, (on a tablet/convertible so can be read out in the chamber) safety checklist, begin pressurisation, on going pressure and safety checks.
 
