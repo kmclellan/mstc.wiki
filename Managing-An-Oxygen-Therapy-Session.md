@@ -44,6 +44,10 @@ The session is recorded.
 
 [#5](../issues/5)  As an Oxygen Session user I would like to be able to manage an oxygen therapy session.
 
+### Related Use Cases
+
+[[Oxygen Chamber Pressurisation Rate]]
+
 ### Notes
 
 1. Should the safety checklist wizard be hard-coded into the app or should it be stored in the database?  Initial inclination is to hardcode it but this would make updating it difficult for most non-programmers and modifying it could be difficult for other centres with different needs.
