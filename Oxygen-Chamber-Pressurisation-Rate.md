@@ -18,10 +18,17 @@ Oxygen session user
 
 1. Chamber pressurisation timer is started.  Three times can be displayed - countdown, count-up and an estimated finishing time (I don't know which would be most useful).
 1. Predicted pressures (in feet of water and in bar) could be displayed for 2ft/min and 3ft/min rates.
-1. [Oxygen Session File](https://github.com/kmclellan/mstc/blob/master/doc/Oxygen%20Session.txt)
+1. Current rate of pressurisation indicator.  This could be based on last the two readings and a slow down factor? The slow down factor could be calculated from experience.  Perhaps the past rate changes for this user at around this length of time into pressurisation and similar pressure?
+1. The repository's [Oxygen Session](https://github.com/kmclellan/mstc/blob/master/doc/Oxygen%20Session.txt) file contains details of a checklist that operators must use during pressurisation.
+1. To update the system with the current pressure, the User could input the pressure manually, using the submit time for the time of the pressure.  Alternatively, possible pressures could be offered to the user (in boxes) and when a pressure is clicked on then the moment of the click is used for the time of that pressure.
+1. There should be a way to correct an incorrect input.
 
 ### Alternative Paths
 
 ### Postconditions
 
 ### Related User Stories
+
+### Notes
+
+In the future, it would be nice to link a digital pressure gauge to the system so that real-time information can be given to the system and the operator.
