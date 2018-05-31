@@ -51,8 +51,8 @@ The list of bookable resources is updated.  The new resource can now be booked j
 
 ### Related Use Cases
 
- 1. (Creating A Bookable Service)
- 1. (Booking A Resource)
- 1. (Booking A Service)
- 1. (Client Self Booking)
- 1. (Flexible Bookable Service)
+ 1. [[Creating A Bookable Service]]
+ 1. [[Booking A Resource]]
+ 1. [[Booking A Service]]
+ 1. [[Client Self Booking]]
+ 1. [[Flexible Bookable Service]]
