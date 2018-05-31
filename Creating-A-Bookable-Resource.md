@@ -32,6 +32,13 @@ None
 
 The list of bookable resources is updated.  The new resource can now be booked just like any other.
 
+### External Resources
+
+Potential external resources:
+ 1. https://github.com/tandusrl/acts_as_bookable
+ 1. https://github.com/kunks001/bookable
+ 1. https://github.com/hardpixel/active-bookings
+
 ### Related User Stories
 
 * [#6](../issues/6) As an admin user I would like to be able to add a bookable resource.
