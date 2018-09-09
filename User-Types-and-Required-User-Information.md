@@ -18,6 +18,7 @@
 * Address
 * main phone number
 * second phone number
+* Emergency Contact details (name, address, phone numbers)
 * new user information reviewed by admin (date and person)
 * Next Review date
 
