@@ -48,20 +48,20 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
 * Names of associated professional (if applicable)(role e.g. carers, translator) and contact numbers
 
 * Medical Record
- * Diagnosis/Illnesses
- * Diagnosis Date (for each illness?)
- * NHS No.
- * GP (name & contact details)
- * Other professionals (Name, contact details, reason, what they do)
- * Referal Type
- * Gender
- * Birth Date
- * Wheelchair User
- * Wheelchair Width - admin defined, probably between 1 and 3 (fractions allowed). Must be assessed and defined by admin if client is a wheelchair user before client can book an oxygen therapy session.
- * Client Medical Record reviewed by admin (date and person)
- * Next Review date (necessary? Use User review date?)
- * Notes for Oxygen Session Users (see "Oxygen Therapy Record - Issues" below)
- * Notes for each type of therapist or for each service used
+  * Diagnosis/Illnesses
+  * Diagnosis Date (for each illness?)
+  * NHS No.
+  * GP (name & contact details)
+  * Other professionals (Name, contact details, reason, what they do)
+  * Referal Type
+  * Gender
+  * Birth Date
+  * Wheelchair User
+  * Wheelchair Width - admin defined, probably between 1 and 3 (fractions allowed). Must be assessed and defined by admin if client is a wheelchair user before client can book an oxygen therapy session.
+  * Client Medical Record reviewed by admin (date and person)
+  * Next Review date (necessary? Use User review date?)
+  * Notes for Oxygen Session Users (see "Oxygen Therapy Record - Issues" below)
+  * Notes for each type of therapist or for each service used
 
 * Physiotherapy Record
  - Status (active/inactive)
@@ -74,15 +74,15 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
  - Physiotherapy History
 
 * Oxygen Therapy Record
- * Evaluation Status (Oxygen Therapy) (Not user modifiable)
- * Protocol applicable to client (Oxygen Therapy) (Not user modifiable)
- * Mask size
- * Own mask (yes/no)
- * Help with mask required (yes/no)
- * Big chair required (yes/no)
- * Post protocol evaluation
- * Issues (notes by operators with a time limit e.g. Ear problems)
- * Freeflow (yes/no)
+  * Evaluation Status (Oxygen Therapy) (Not user modifiable)
+  * Protocol applicable to client (Oxygen Therapy) (Not user modifiable)
+  * Mask size
+  * Own mask (yes/no)
+  * Help with mask required (yes/no)
+  * Big chair required (yes/no)
+  * Post protocol evaluation
+  * Issues (notes by operators with a time limit e.g. Ear problems)
+  * Freeflow (yes/no)
 
 ### Volunteer
 
