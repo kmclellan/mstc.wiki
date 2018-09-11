@@ -64,14 +64,14 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
   * Notes for each type of therapist or for each service used
 
 * Physiotherapy Record
- - Status (active/inactive)
- - Next Review Date (Client Viewable)
- - Physiotherapy Problems (Client Viewable)
- - Current Physiotherapy Management (Client Viewable)
- - Current Physiotherapy Goals (Client Viewable)
- - Assigned Physiotherapist (Client Viewable)
- - Therapist's Notes (Client Viewable?)
- - Physiotherapy History
+  - Status (active/inactive)
+  - Next Review Date (Client Viewable)
+  - Physiotherapy Problems (Client Viewable)
+  - Current Physiotherapy Management (Client Viewable)
+  - Current Physiotherapy Goals (Client Viewable)
+  - Assigned Physiotherapist (Client Viewable)
+  - Therapist's Notes (Client Viewable?)
+  - Physiotherapy History
 
 * Oxygen Therapy Record
   * Evaluation Status (Oxygen Therapy) (Not user modifiable)
