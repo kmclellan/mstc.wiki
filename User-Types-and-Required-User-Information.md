@@ -21,6 +21,8 @@
 * Emergency Contact details (name, address, phone numbers)
 * new user information reviewed by admin (date and person)
 * Next Review date
+* Languages spoken
+
 
 ### Admin
 
@@ -36,18 +38,15 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Record.txt
 
 https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
 
-
-* Emergency Contact & Details
-* Next of kin & Contact Details
+* Next of kin & Contact Details (name, phone numbers, address)
 * Referal Type
 * Registration Date
 * Client Record reviewed by admin (date and person)
 * Next Review date (necessary? Use User review date?)
 * Services Used
-* Language spoken
- * Name of translator(s)
 * If a minor names of parents or guardians.
-* Names of carers (if applicable) and contact numbers
+* Names of associated professional (if applicable)(role e.g. carers, translator) and contact numbers
+
 * Medical Record
  * Diagnosis/Illnesses
  * Diagnosis Date (for each illness?)
@@ -63,6 +62,7 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
  * Next Review date (necessary? Use User review date?)
  * Notes for Oxygen Session Users (see "Oxygen Therapy Record - Issues" below)
  * Notes for each type of therapist or for each service used
+
 * Physiotherapy Record
  * Status (active/inactive)
  * Next Review Date (Client Viewable)
@@ -72,6 +72,7 @@ https://github.com/kmclellan/mstc/blob/master/doc/Client%20Medical%20Record.txt
  * Assigned Physiotherapist (Client Viewable)
  * Therapist's Notes (Client Viewable?)
  * Physiotherapy History
+
 * Oxygen Therapy Record
  * Evaluation Status (Oxygen Therapy) (Not user modifiable)
  * Protocol applicable to client (Oxygen Therapy) (Not user modifiable)
